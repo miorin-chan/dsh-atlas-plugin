@@ -9,17 +9,17 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-local-plugin-reload':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-plugin-entry':
-        specifier: link:../dsh-plugin-entry
-        version: link:../dsh-plugin-entry
+        specifier: 0.1.0
+        version: 0.1.0
       '@miorin/dsh-plugin-panel-toggle':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-plugin-security-audit':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.1.0
@@ -223,16 +223,20 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-local-plugin-reload@0.1.1':
-    resolution: {integrity: sha512-U9dRL/cmjBMWlL3KvV6kz7PcF5vywnGHNGk2YYAR5oOoPHFG4UHM0lrl+nCd+8FfSeMd4eqfAfhp7hmoKk++qw==}
+  '@miorin/dsh-local-plugin-reload@0.1.2':
+    resolution: {integrity: sha512-avSvEKWirAS+LKNacrG+nNQr1aAirfb0YBQ111GyRq2/Dcxw+jvUBs7vYStmDWK7wN8jraI7utMWofo8+TRmnQ==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
-  '@miorin/dsh-plugin-panel-toggle@0.1.1':
-    resolution: {integrity: sha512-qZ6XCLOYYKSo10gV1bLTGGth9SHQ5/gScRWrYZRUAzACLroilIy7dFytSU3VRKiWJbyA4XxBwnBWJ8r1WXtpVw==}
+  '@miorin/dsh-plugin-entry@0.1.0':
+    resolution: {integrity: sha512-89SboR4XnWqwMLDeELnbFlqSOEkkOwFpku3WKpt6sZalQsVCld3b+xENpg5cIsb/+4r+CiICNXrqHujmIsPyIA==}
+    engines: {dsh: '>=0.2.2-rc.5'}
+
+  '@miorin/dsh-plugin-panel-toggle@0.1.2':
+    resolution: {integrity: sha512-1/ZTgxMmViFtQG2AMJaWrtlX+Uz/FNgYc6JRgiWBB+TpAzuWDXCklK+Xe9ANIHSeYFJtILMxJOrTuUKvP5MFCw==}
     engines: {dsh: '>=0.2.2-rc.3'}
 
-  '@miorin/dsh-plugin-security-audit@0.1.1':
-    resolution: {integrity: sha512-EToCqSd69c394++RSYypgrIhEgsd9X+si9GJWFkrXDLGmWoi3n13HDUznN1waWyNtRxZrYIuYsjKwesXrwJoZg==}
+  '@miorin/dsh-plugin-security-audit@0.1.2':
+    resolution: {integrity: sha512-5ZOdeKghl2zga96YSKwVB58xIW30K0xBX1/fxDlcVNerWNhncz8OstL9fEQmBtqe+Y7p1Cg/HEJJ4zbLpAjscQ==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
   '@standard-schema/spec@1.1.0':
@@ -347,11 +351,13 @@ snapshots:
 
   '@miorin/dsh-aggregate@0.1.0': {}
 
-  '@miorin/dsh-local-plugin-reload@0.1.1': {}
+  '@miorin/dsh-local-plugin-reload@0.1.2': {}
 
-  '@miorin/dsh-plugin-panel-toggle@0.1.1': {}
+  '@miorin/dsh-plugin-entry@0.1.0': {}
 
-  '@miorin/dsh-plugin-security-audit@0.1.1': {}
+  '@miorin/dsh-plugin-panel-toggle@0.1.2': {}
+
+  '@miorin/dsh-plugin-security-audit@0.1.2': {}
 
   '@standard-schema/spec@1.1.0': {}
 
