@@ -1,21 +1,21 @@
 name: '@miorin/dsh-atlas-plugin'
-version: 0.2.0
+version: 0.2.2
 private: false
 description: 'Plugin panel shortcut, local bundle management, and security audits before updates.'
 license: MIT
 engines:
-  dsh: '>=0.2.3-alpha.4'
+  dsh: '>=0.2.3-alpha.4 <0.2.4-0'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-plugin-panel-toggle'
-    spec: 0.1.1
+    spec: 0.1.3
     enabled: true
   - name: '@miorin/dsh-plugin-entry'
-    spec: link:../dsh-plugin-entry
+    spec: 0.1.1
     enabled: true
   - name: '@miorin/dsh-local-plugin-reload'
-    spec: 0.1.1
+    spec: 0.1.3
     enabled: true
   - name: '@miorin/dsh-plugin-security-audit'
-    spec: 0.1.1
+    spec: 0.1.3
     enabled: true

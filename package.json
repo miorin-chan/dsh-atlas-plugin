@@ -1,7 +1,6 @@
 {
   "name": "@miorin/dsh-atlas-plugin",
-  "version": "0.2.0",
-  "private": false,
+  "version": "0.2.2",
   "license": "MIT",
   "type": "module",
   "description": "Plugin panel shortcut, local bundle management, and security audits before updates.",
@@ -34,7 +33,7 @@
     "docs/DETAIL.*.md"
   ],
   "engines": {
-    "dsh": ">=0.2.3-alpha.4",
+    "dsh": ">=0.2.3-alpha.4 <0.2.4-0",
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {
@@ -87,10 +86,10 @@
     }
   },
   "dependencies": {
-    "@miorin/dsh-local-plugin-reload": "0.1.1",
-    "@miorin/dsh-plugin-entry": "link:../dsh-plugin-entry",
-    "@miorin/dsh-plugin-panel-toggle": "0.1.1",
-    "@miorin/dsh-plugin-security-audit": "0.1.1"
+    "@miorin/dsh-local-plugin-reload": "0.1.3",
+    "@miorin/dsh-plugin-entry": "0.1.1",
+    "@miorin/dsh-plugin-panel-toggle": "0.1.3",
+    "@miorin/dsh-plugin-security-audit": "0.1.3"
   },
   "publishConfig": {
     "access": "public"
