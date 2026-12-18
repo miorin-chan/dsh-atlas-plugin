@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plano de melhoria modular de plugins",
-    "description": "Atalho do painel, gestão de pacotes locais e auditorias de segurança antes de atualizações.",
+    "description": "Atalho do painel, aba padrão, pesquisa de plug-ins, gestão de pacotes locais e auditorias de atualizações.",
     "detail": "docs/DETAIL.pt.md"
   }
 }

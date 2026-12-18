@@ -44,6 +44,10 @@ test('declares member plugin rows in order plus the aggregate runtime row', asyn
   const memberNames = rows.slice(0, -1).map(row => row.name.split('/').slice(0, 2).join('/'))
   const deduped = memberNames.filter((name, index) => index === 0 || memberNames[index - 1] !== name)
   assert.deepEqual(deduped, manifest.dsh.aggregate.plugins)
+  assert.equal(manifest.dsh.aggregate.defaults['@miorin/dsh-plugin-search'], true)
+  assert.deepEqual(rows.find(row => row.id === 'dsh-plugin-search'), {
+    id: 'dsh-plugin-search', name: '@miorin/dsh-plugin-search',
+  })
 })
 
 test('loads built index.js and client.js via ModuleLoader envelope', async () => {

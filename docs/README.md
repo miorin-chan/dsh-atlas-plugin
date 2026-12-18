@@ -11,6 +11,9 @@
 - [选择默认页签](../../dsh-plugin-entry/README.zh.md)。
   在聚合卡详情展开 **插件页入口管理**，选择 **默认页签**。
   下次从侧栏打开插件页时生效。
+- [搜索插件](../../dsh-plugin-search/README.zh.md)。
+  在 **插件 → 搜索** 中输入插件或包内成员的名称、标识或描述，查看匹配成员的说明和开关状态。
+  点击结果进入所属包详情。也可把 **搜索** 设为默认页签。
 - [重装本地插件](../../dsh-local-plugin-reload/README.zh.md)。
   在 **插件 → 本地** 打开目标详情，点铅笔，选择 **破坏性重装** 并确认。
   本聚合包本身通过插件页的常规操作管理。
@@ -22,12 +25,11 @@
 
 ## 兼容条件
 
-需要 DeepSeek Harness `0.2.2-rc.5` 或更新版本的 Web 客户端。
+含搜索的本地开发版适用于 DeepSeek Harness `>=0.3.0-rc.4 <0.3.1-0`。
 
 ## 安装
 
-1. 从工作区根目录运行 `node tools/dsh-aggregate/src/cli.mts generate plugins/dsh-atlas-plugin` 与
-   `pnpm --dir plugins/dsh-atlas-plugin install`。
+1. 将本包与 `dsh-plugin-search` 放在同一父目录下，依次在搜索插件和本包的仓库中运行 `pnpm install --frozen-lockfile`。
 2. 如果目标 profile 已单独安装任何成员，记下开关状态，再移除独立安装的包，避免行 ID 重复。
 3. 在 **插件 → 添加插件** 选择聚合包目录，然后在新卡片恢复各成员的开关状态。
 
@@ -37,12 +39,12 @@
 
 ## 维护
 
-在默认工作区运行 `npm run build`（调用 `tools/dsh-aggregate`）更新 `package.json` 依赖与 `dsh.aggregate` v1 契约、
+在本包目录运行 `npm run build`（调用 `@miorin/dsh-aggregate`）更新 `package.json` 依赖与 `dsh.aggregate` v1 契约、
 `cordis.patch.yml` 以及独立运行时入口 `index.js`、`client.js`。
 `npm test` 重新生成并校验，`npm run check` 只读检查生成物是否有漂移。新增或升级注册表成员时，
 先更新[聚合清单](../aggregate.yml)，用 `pnpm add --save-exact --ignore-scripts <包名>@<版本>` 装齐新版本，
 再执行 `npm run build` 与 `pnpm install`，同步提交依赖清单、锁文件和 patch。
-「插件页入口管理」尚未发布，当前用 `link:` 引用相邻的本地源码仓库。
+「插件搜索」尚未发布，当前用 `link:` 引用相邻的本地源码仓库。
 本地安装前先在成员目录运行 `pnpm install` 构建产物。
 发布聚合包前须先发布成员，再把链接钉为已发布版本。
 
@@ -68,6 +70,12 @@ Chrome 中确认审计按钮在原生更新旁，点击后只有输入框显示�
 将默认页签设为 `Local`，并从侧栏重新进入该页签。
 浏览器控制台无错误。
 
+2026-12-18 在 DSH `0.3.0-rc.4` 的一次性 Web profile 中验证了聚合包和五个成员全部链接至本地的快照。
+插件页按「搜索、已安装、本地」排列，默认入口仍可设置。
+把「搜索」设为默认页签后，从侧栏可直接进入。搜索 `reload` 能找到「本地插件重载」。
+关闭「插件安全审计」后，对应搜索结果显示成员已关闭，包保持启用。
+关闭「插件搜索」后恢复「已安装、本地」，重新启用后入口恢复。
+
 ## Usage
 
 - [Open Plugins](../../dsh-plugin-panel-toggle/README.md) with `Mod+Shift+,`.
@@ -76,6 +84,9 @@ Chrome 中确认审计按钮在原生更新旁，点击后只有输入框显示�
 - [Choose a default tab](../../dsh-plugin-entry/README.md).
   Expand **Plugins landing page** in this bundle's details, then choose **Default tab**.
   It applies the next time you open Plugins from the sidebar.
+- [Search plugins](../../dsh-plugin-search/README.md) by name, ID or description in **Plugins → Search**.
+  Check the matching components and their switch states, then select a bundle to open its details.
+  You can also set **Search** as your default tab.
 - [Reinstall a local bundle](../../dsh-local-plugin-reload/README.md) from **Plugins → Local**.
   Open its details, click the pencil, then choose **Destructive reload** and confirm.
   Use the standard plugin controls to manage this aggregate itself.
@@ -88,12 +99,12 @@ in [Development Modular Improvement Plan](../../dsh-atlas-dev/README.md) (`@mior
 
 ## Compatibility
 
-Requires the Web client on DeepSeek Harness `0.2.2-rc.5` or later.
+The local build with plugin search requires DeepSeek Harness `>=0.3.0-rc.4 <0.3.1-0`.
 
 ## Install
 
-1. From the workspace root, run `node tools/dsh-aggregate/src/cli.mts generate plugins/dsh-atlas-plugin`
-   and `pnpm --dir plugins/dsh-atlas-plugin install`.
+1. Check out `dsh-plugin-search` next to this bundle.
+   Run `pnpm install --frozen-lockfile` in the search plugin, then in this bundle.
 2. If any member is installed separately in the target profile, note its switch state and remove its bundle
    to avoid duplicate row IDs.
 3. In **Plugins → Add plugin**, select the bundle directory.

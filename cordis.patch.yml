@@ -8,6 +8,9 @@
     # @miorin/dsh-plugin-entry
     - id: dsh-plugin-entry
       name: '@miorin/dsh-plugin-entry'
+    # @miorin/dsh-plugin-search
+    - id: dsh-plugin-search
+      name: '@miorin/dsh-plugin-search'
     # @miorin/dsh-local-plugin-reload
     - id: dsh-local-plugin-reload
       name: '@miorin/dsh-local-plugin-reload'

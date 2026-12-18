@@ -17,6 +17,9 @@ importers:
       '@miorin/dsh-plugin-panel-toggle':
         specifier: 0.1.4
         version: 0.1.4
+      '@miorin/dsh-plugin-search':
+        specifier: link:../dsh-plugin-search
+        version: link:../dsh-plugin-search
       '@miorin/dsh-plugin-security-audit':
         specifier: 0.1.4
         version: 0.1.4

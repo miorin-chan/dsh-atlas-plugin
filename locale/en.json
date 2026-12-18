@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plugin Modular Improvement Plan",
-    "description": "Plugin panel shortcut, local bundle management, and security audits before updates.",
+    "description": "Open Plugins with a shortcut, set the default tab, search plugins, reinstall local bundles, and audit updates.",
     "detail": "docs/DETAIL.en.md"
   }
 }
