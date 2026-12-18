@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan de mejora modular de plugins",
-    "description": "Atajo del panel, pestaña predeterminada, búsqueda de complementos, gestión de paquetes locales y auditorías de actualizaciones.",
+    "description": "Atajo del panel, pestaña predeterminada, orden de las pestañas, búsqueda de plugins, reinstalación local y auditoría de actualizaciones.",
     "detail": "docs/DETAIL.es.md"
   }
 }

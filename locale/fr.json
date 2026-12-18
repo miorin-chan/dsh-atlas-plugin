@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan d’amélioration modulaire des extensions",
-    "description": "Raccourci du panneau, onglet par défaut, recherche de plugins, gestion des plugins locaux et audit des mises à jour.",
+    "description": "Raccourci du panneau, onglet par défaut, ordre des onglets, recherche d’extensions, réinstallation locale et audit des mises à jour.",
     "detail": "docs/DETAIL.fr.md"
   }
 }

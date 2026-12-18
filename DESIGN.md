@@ -8,10 +8,10 @@
 
 ## 目标体验与边界
 
-- 聚合包收录插件面板快捷键（`@miorin/dsh-plugin-panel-toggle`）、
-  插件页入口管理（`@miorin/dsh-plugin-entry`）、插件搜索（`@miorin/dsh-plugin-search`）、
+- [聚合清单](aggregate.yml)收录插件面板快捷键（`@miorin/dsh-plugin-panel-toggle`）、
+  插件页入口管理（`@miorin/dsh-plugin-entry`）、
+  [插件页签排序](#插件页签排序)（`@miorin/dsh-plugin-tab-order`）、插件搜索（`@miorin/dsh-plugin-search`）、
   本地插件重载（`@miorin/dsh-local-plugin-reload`）与插件安全审计（`@miorin/dsh-plugin-security-audit`），默认全部启用。
-  [插件页签排序](#插件页签排序)是新增独立成员的设计，当前版本提供的成员以[聚合清单](aggregate.yml)为准。
 - 插件列表呈现一张「插件模块化改良计划」卡片。
   用户在详情页分别启停成员，展开对应行调整设置。
 - 本地重装可管理其他本地安装插件，但不把自身所属聚合包作为重装目标。

@@ -12,6 +12,10 @@
 - [选择默认页签](../../dsh-plugin-entry/README.zh.md)。
   在聚合卡详情展开 **插件页入口管理**，选择 **默认页签**。
   下次从侧栏打开插件页时生效。
+- [调整页签顺序](../../dsh-plugin-tab-order/README.zh.md)。
+  展开 **插件页签排序**，拖动行首手柄调整顺序。把虚线行拖到希望新页签出现的位置。
+  虚线下的缩进项会跟着它移动，单独拖出一项就能记住该项的位置。
+  排序不会更改默认页签。
 - [搜索插件](../../dsh-plugin-search/README.zh.md)。
   在 **插件 → 搜索** 中输入插件或包内成员的名称、标识或描述，查看匹配成员的说明和开关状态。
   点击结果进入所属包详情。也可把 **搜索** 设为默认页签。
@@ -26,11 +30,12 @@
 
 ## 兼容条件
 
-含搜索的本地开发版适用于 DeepSeek Harness `>=0.3.0-rc.4 <0.3.1-0`。
+本地开发版适用于 DeepSeek Harness `>=0.3.0-rc.4 <0.3.1-0`。
 
 ## 安装
 
-1. 将本包与 `dsh-plugin-search` 放在同一父目录下，依次在搜索插件和本包的仓库中运行 `pnpm install --frozen-lockfile`。
+1. 将 `dsh-plugin-tab-order` 和 `dsh-plugin-search` 与本包放在同一父目录下。
+   先在这两个成员仓库中分别运行 `pnpm install --frozen-lockfile`，再在本包仓库中运行同一命令。
 2. 如果目标 profile 已单独安装任何成员，记下开关状态，再移除独立安装的包，避免行 ID 重复。
 3. 在 **插件 → 添加插件** 选择聚合包目录，然后在新卡片恢复各成员的开关状态。
 
@@ -45,7 +50,7 @@
 `npm test` 重新生成并校验，`npm run check` 只读检查生成物是否有漂移。新增或升级注册表成员时，
 先更新[聚合清单](../aggregate.yml)，用 `pnpm add --save-exact --ignore-scripts <包名>@<版本>` 装齐新版本，
 再执行 `npm run build` 与 `pnpm install`，同步提交依赖清单、锁文件和 patch。
-「插件搜索」尚未发布，当前用 `link:` 引用相邻的本地源码仓库。
+「插件页签排序」和「插件搜索」当前用 `link:` 引用相邻的本地源码仓库。
 本地安装前先在成员目录运行 `pnpm install` 构建产物。
 发布聚合包前须先发布成员，再把链接钉为已发布版本。
 
@@ -54,6 +59,8 @@
 在一次性 profile 中确认成员可独立启停，关闭整卡后撤下成员行与运行时行，恢复后各出现一次。
 用测试插件或测试仓库检查来源切换与停用后的界面，不在日常 profile 中验证。
 浏览器中检查快捷键双向切换与「本地」标签页。
+按[页签排序的成功标准](../DESIGN.md#成功标准)核对新增第三方页签、拖出跟随项及停用恢复。
+单独停用排序后，默认入口应保持可用。
 审计入口的行为与范围见[审计插件文档](../../dsh-plugin-security-audit/docs/README.md)。
 聚合卡详情应隐藏其自身的重装入口，其他可移除的本地 bundle 仍可使用重装入口。
 
@@ -77,6 +84,12 @@ Chrome 中确认审计按钮在原生更新旁，点击后只有输入框显示�
 关闭「插件安全审计」后，对应搜索结果显示成员已关闭，包保持启用。
 关闭「插件搜索」后恢复「已安装、本地」，重新启用后入口恢复。
 
+同日在一次性 Web profile 中验证了包含「插件页签排序」的六成员聚合包，以及六个成员都链接到本地的开发快照。
+在浅色和深色界面中，移动空虚线后新增的第三方页签出现在指定位置。
+把「收藏」拖出后，「看板」仍然跟随。两者停用期间移动空虚线，按两种次序重新启用后得到相同顺序。
+将「看板」设为默认入口，刷新、单独停用排序、重新启用和恢复默认顺序后，从侧栏仍能进入「看板」。
+桌面和 320 像素宽的页签栏均检查了选中滑块、内容和键盘焦点，浏览器未记录错误。
+
 ## Usage
 
 - [Open Plugins](../../dsh-plugin-panel-toggle/README.md) with `Mod+Shift+,`.
@@ -85,6 +98,11 @@ Chrome 中确认审计按钮在原生更新旁，点击后只有输入框显示�
 - [Choose a default tab](../../dsh-plugin-entry/README.md).
   Expand **Plugins landing page** in this bundle's details, then choose **Default tab**.
   It applies the next time you open Plugins from the sidebar.
+- [Reorder tabs](../../dsh-plugin-tab-order/README.md).
+  Expand **Plugin tab order** and drag the tab rows.
+  Move the dashed line to choose where new tabs appear.
+  Indented tabs move with the line. Drag one out to give it its own position.
+  Your default tab stays the same.
 - [Search plugins](../../dsh-plugin-search/README.md) by name, ID or description in **Plugins → Search**.
   Check the matching components and their switch states, then select a bundle to open its details.
   You can also set **Search** as your default tab.
@@ -100,12 +118,12 @@ in [Development Modular Improvement Plan](../../dsh-atlas-dev/README.md) (`@mior
 
 ## Compatibility
 
-The local build with plugin search requires DeepSeek Harness `>=0.3.0-rc.4 <0.3.1-0`.
+The local build requires DeepSeek Harness `>=0.3.0-rc.4 <0.3.1-0`.
 
 ## Install
 
-1. Check out `dsh-plugin-search` next to this bundle.
-   Run `pnpm install --frozen-lockfile` in the search plugin, then in this bundle.
+1. Check out `dsh-plugin-tab-order` and `dsh-plugin-search` next to this bundle.
+   Run `pnpm install --frozen-lockfile` in each of those two checkouts, then in this bundle.
 2. If any member is installed separately in the target profile, note its switch state and remove its bundle
    to avoid duplicate row IDs.
 3. In **Plugins → Add plugin**, select the bundle directory.

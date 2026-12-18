@@ -6,6 +6,7 @@ const runtime = createAggregateClient({
   members: [
     "@miorin/dsh-plugin-panel-toggle",
     "@miorin/dsh-plugin-entry",
+    "@miorin/dsh-plugin-tab-order",
     "@miorin/dsh-plugin-search",
     "@miorin/dsh-local-plugin-reload",
     "@miorin/dsh-plugin-security-audit",
@@ -13,6 +14,7 @@ const runtime = createAggregateClient({
   defaults: {
     "@miorin/dsh-plugin-panel-toggle": true,
     "@miorin/dsh-plugin-entry": true,
+    "@miorin/dsh-plugin-tab-order": true,
     "@miorin/dsh-plugin-search": true,
     "@miorin/dsh-local-plugin-reload": true,
     "@miorin/dsh-plugin-security-audit": true,

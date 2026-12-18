@@ -8,6 +8,9 @@
     # @miorin/dsh-plugin-entry
     - id: dsh-plugin-entry
       name: '@miorin/dsh-plugin-entry'
+    # @miorin/dsh-plugin-tab-order
+    - id: dsh-plugin-tab-order
+      name: '@miorin/dsh-plugin-tab-order'
     # @miorin/dsh-plugin-search
     - id: dsh-plugin-search
       name: '@miorin/dsh-plugin-search'

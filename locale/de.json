@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Modularer Verbesserungsplan für Plugins",
-    "description": "Tastenkürzel, Standardtab, Plugin-Suche, Verwaltung lokaler Pakete und Sicherheitsprüfung vor Updates.",
+    "description": "Tastenkürzel, Standardtab, Tab-Reihenfolge, Plugin-Suche, Neuinstallation lokaler Pakete und Sicherheitsprüfung vor Updates.",
     "detail": "docs/DETAIL.de.md"
   }
 }

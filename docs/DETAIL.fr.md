@@ -1,5 +1,6 @@
-Ouvrez la page des plugins avec un raccourci,
-choisissez l’onglet par défaut, recherchez des plugins ou leurs composants,
+Ouvrez la page des extensions avec un raccourci et choisissez l’onglet par défaut.
+Faites glisser les lignes pour réorganiser les onglets ou choisir où apparaissent les nouveaux.
+Recherchez des extensions ou leurs composants,
 réinstallez des extensions locales et préparez des brouillons d’audit pour les mises à jour.
 Chaque fonction peut être activée ou désactivée séparément.
 

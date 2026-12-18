@@ -44,10 +44,14 @@ test('declares member plugin rows in order plus the aggregate runtime row', asyn
   const memberNames = rows.slice(0, -1).map(row => row.name.split('/').slice(0, 2).join('/'))
   const deduped = memberNames.filter((name, index) => index === 0 || memberNames[index - 1] !== name)
   assert.deepEqual(deduped, manifest.dsh.aggregate.plugins)
+  const landing = rows.findIndex(row => row.id === 'dsh-plugin-entry')
+  assert.ok(landing >= 0)
+  assert.deepEqual(rows.slice(landing + 1, landing + 3), [
+    { id: 'dsh-plugin-tab-order', name: '@miorin/dsh-plugin-tab-order' },
+    { id: 'dsh-plugin-search', name: '@miorin/dsh-plugin-search' },
+  ])
+  assert.equal(manifest.dsh.aggregate.defaults['@miorin/dsh-plugin-tab-order'], true)
   assert.equal(manifest.dsh.aggregate.defaults['@miorin/dsh-plugin-search'], true)
-  assert.deepEqual(rows.find(row => row.id === 'dsh-plugin-search'), {
-    id: 'dsh-plugin-search', name: '@miorin/dsh-plugin-search',
-  })
 })
 
 test('loads built index.js and client.js via ModuleLoader envelope', async () => {

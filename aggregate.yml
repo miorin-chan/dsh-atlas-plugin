@@ -1,7 +1,7 @@
 name: '@miorin/dsh-atlas-plugin'
 version: 0.2.3
 private: false
-description: 'Open Plugins with a shortcut, set the default tab, search plugins, reinstall local bundles, and audit updates.'
+description: 'Open Plugins with a shortcut, choose a default tab, reorder tabs, search plugins, reinstall local bundles, and audit updates.'
 license: MIT
 engines:
   dsh: '>=0.3.0-rc.4 <0.3.1-0'
@@ -12,6 +12,9 @@ plugins:
     enabled: true
   - name: '@miorin/dsh-plugin-entry'
     spec: 0.1.2
+    enabled: true
+  - name: '@miorin/dsh-plugin-tab-order'
+    spec: link:../dsh-plugin-tab-order
     enabled: true
   - name: '@miorin/dsh-plugin-search'
     spec: link:../dsh-plugin-search
