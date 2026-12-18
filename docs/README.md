@@ -13,7 +13,8 @@
   在聚合卡详情展开 **插件页入口管理**，选择 **默认页签**。
   下次从侧栏打开插件页时生效。
 - [调整页签顺序](../../dsh-plugin-tab-order/README.zh.md)。
-  展开 **插件页签排序**，拖动行首手柄调整顺序。把虚线行拖到希望新页签出现的位置。
+  点页签栏右侧的双向箭头，或在聚合卡中展开 **插件页签排序**。
+  拖动行首手柄，在列表上方预览顺序，松手即保存。把虚线行拖到希望新页签出现的位置。
   虚线下的缩进项会跟着它移动，单独拖出一项就能记住该项的位置。
   排序不会更改默认页签。
 - [搜索插件](../../dsh-plugin-search/README.zh.md)。
@@ -89,6 +90,8 @@ Chrome 中确认审计按钮在原生更新旁，点击后只有输入框显示�
 把「收藏」拖出后，「看板」仍然跟随。两者停用期间移动空虚线，按两种次序重新启用后得到相同顺序。
 将「看板」设为默认入口，刷新、单独停用排序、重新启用和恢复默认顺序后，从侧栏仍能进入「看板」。
 桌面和 320 像素宽的页签栏均检查了选中滑块、内容和键盘焦点，浏览器未记录错误。
+从第三方页签点击右侧排序图标，在弹窗内调整顺序、恢复默认和关闭，选中页签保持不变。
+拖动中取消可还原预览与分组数量。窄屏横向滚动时，图标保持可见，停用排序成员时消失。
 
 ## Usage
 
@@ -99,7 +102,8 @@ Chrome 中确认审计按钮在原生更新旁，点击后只有输入框显示�
   Expand **Plugins landing page** in this bundle's details, then choose **Default tab**.
   It applies the next time you open Plugins from the sidebar.
 - [Reorder tabs](../../dsh-plugin-tab-order/README.md).
-  Expand **Plugin tab order** and drag the tab rows.
+  Select the opposing arrows at the right of the tabs, or expand **Plugin tab order** in the bundle details.
+  Drag a row to preview the order. Drop it to save.
   Move the dashed line to choose where new tabs appear.
   Indented tabs move with the line. Drag one out to give it its own position.
   Your default tab stays the same.
