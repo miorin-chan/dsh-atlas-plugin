@@ -1,6 +1,6 @@
 {
   "name": "@miorin/dsh-atlas-plugin",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "license": "MIT",
   "type": "module",
   "description": "Open Plugins with a shortcut, choose a default tab, reorder tabs, search plugins, reinstall local bundles, and audit updates.",
@@ -93,9 +93,9 @@
     "@miorin/dsh-local-plugin-reload": "0.1.4",
     "@miorin/dsh-plugin-entry": "0.1.2",
     "@miorin/dsh-plugin-panel-toggle": "0.1.4",
-    "@miorin/dsh-plugin-search": "link:../dsh-plugin-search",
+    "@miorin/dsh-plugin-search": "0.1.0",
     "@miorin/dsh-plugin-security-audit": "0.1.4",
-    "@miorin/dsh-plugin-tab-order": "link:../dsh-plugin-tab-order"
+    "@miorin/dsh-plugin-tab-order": "0.1.0"
   },
   "publishConfig": {
     "access": "public"
